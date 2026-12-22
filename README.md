@@ -12,7 +12,7 @@ A tiny free Windows tool that waits for the job for you, with a 60-second countd
 
 [![Latest release](https://img.shields.io/github/v/release/PriyanshuGeTRekT/shutdown-pc-when-download-finishes?style=flat-square&color=7C5CFF)](https://github.com/PriyanshuGeTRekT/shutdown-pc-when-download-finishes/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/PriyanshuGeTRekT/shutdown-pc-when-download-finishes/total?style=flat-square&color=7C5CFF)](https://github.com/PriyanshuGeTRekT/shutdown-pc-when-download-finishes/releases)
-[![Stars](https://img.shields.io/github/stars/PriyanshuGeTRekT/shutdown-pc-when-download-finishes?style=flat-square&color=7C5CFF)](https://github.com/PriyanshuGeTRekT/shutdown-pc-when-download-finishes/stargazers)
+[![Stars](https://img.shields.io/github/stars/PriyanshuGeTRekT/shutdown-pc-when-download-finishes?style=flat-square&color=7C5CFF)](https://github.com/PriyanshuGeTRekT/shutdown-pc-when-download-finishes)
 [![Build](https://img.shields.io/github/actions/workflow/status/PriyanshuGeTRekT/shutdown-pc-when-download-finishes/build.yml?branch=main&style=flat-square)](https://github.com/PriyanshuGeTRekT/shutdown-pc-when-download-finishes/actions/workflows/build.yml)
 [![License: MIT](https://img.shields.io/github/license/PriyanshuGeTRekT/shutdown-pc-when-download-finishes?style=flat-square&color=7C5CFF)](LICENSE)
 [![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-7C5CFF?style=flat-square&logo=windows&logoColor=white)](#install)
