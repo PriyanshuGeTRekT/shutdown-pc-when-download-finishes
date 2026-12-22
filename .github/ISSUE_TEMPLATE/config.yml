@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas (Discussions)
+    url: https://github.com/PriyanshuGeTRekT/shutdown-pc-when-download-finishes/discussions
+    about: Ask how to set something up, share a tip, or float an idea.
+  - name: Video guide
+    url: https://youtu.be/gIg8YSYCPsE
+    about: Watch how SleepWhenDone works before opening an issue.
+  - name: Report a security issue privately
+    url: https://github.com/PriyanshuGeTRekT/shutdown-pc-when-download-finishes/security/advisories/new
+    about: Please don't post security problems as public issues.

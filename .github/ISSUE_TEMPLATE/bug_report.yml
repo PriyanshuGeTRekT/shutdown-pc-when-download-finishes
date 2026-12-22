@@ -1,0 +1,75 @@
+name: Bug report
+description: Something doesn't work as expected
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! **Privacy:** before you paste logs or screenshots, replace your Windows user name
+        (e.g. in `C:\Users\<name>\...`) with `USERNAME`, and your PC name with `PC-NAME`.
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Press Win+R, type `winver`. For example "Windows 11 24H2".
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: SleepWhenDone version
+      description: Shown at the bottom of Settings, for example 1.0.0.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: trigger
+    attributes:
+      label: Which trigger were you using?
+      options:
+        - Download finishes
+        - Steam finishes
+        - Program closes
+        - Program goes idle
+        - Folder stops growing
+        - Timer
+        - Not trigger-related
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Pick "Download finishes" → "Shut down"
+        2. Start a Steam download, click Start watching
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: history.log / error.log (optional)
+      description: From `%APPDATA%\SleepWhenDone\`. Replace your user name with `USERNAME` first.
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I replaced my Windows user name and PC name in logs and screenshots.
+          required: true

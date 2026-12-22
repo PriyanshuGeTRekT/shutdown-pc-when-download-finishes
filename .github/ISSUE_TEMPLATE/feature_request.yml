@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest an idea or a new trigger/action
+title: "[Idea]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The job you're waiting for and what should happen afterwards.
+      placeholder: I want my PC to sleep when my Blender render finishes, but...
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: How you'd like SleepWhenDone to handle it.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Anything you tried already?
+  - type: markdown
+    attributes:
+      value: Please replace your Windows user name with `USERNAME` in any paths or screenshots.
